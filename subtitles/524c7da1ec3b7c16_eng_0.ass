@@ -1,0 +1,399 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1432
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:08.74,0:00:10.14,Default,,0,0,0,,♪ POWER RANGERS ♪
+Dialogue: 0,0:00:15.08,0:00:16.15,Default,,0,0,0,,GO!
+Dialogue: 0,0:00:16.15,0:00:18.08,Default,,0,0,0,,♪ HERE COMES THE POWER RANGERS ♪
+Dialogue: 0,0:00:18.09,0:00:19.09,Default,,0,0,0,,♪ JUNGLE FURY ♪
+Dialogue: 0,0:00:19.09,0:00:20.39,Default,,0,0,0,,GO!
+Dialogue: 0,0:00:20.39,0:00:23.96,Default,,0,0,0,,♪ TRAINING HARD\N   TO BE THE BEST THAT WE CAN ♪
+Dialogue: 0,0:00:23.96,0:00:25.33,Default,,0,0,0,,♪ POWER RANGERS ♪
+Dialogue: 0,0:00:25.33,0:00:30.23,Default,,0,0,0,,♪ PROTECTING PEOPLE\N   FROM THE EVIL DAI SHI CLAN ♪
+Dialogue: 0,0:00:30.23,0:00:31.40,Default,,0,0,0,,♪ STAND UP\N   FOR WHAT WE KNOW IS RIGHT ♪
+Dialogue: 0,0:00:31.40,0:00:32.70,Default,,0,0,0,,♪ WE WILL NEVER LOSE A FIGHT ♪
+Dialogue: 0,0:00:32.70,0:00:34.37,Default,,0,0,0,,♪ DAI SHI ♪\N                     ♪ GO AWAY ♪
+Dialogue: 0,0:00:34.37,0:00:35.67,Default,,0,0,0,,♪ WE'RE HERE ♪\N             ♪ TO SAVE THE DAY ♪
+Dialogue: 0,0:00:35.67,0:00:38.00,Default,,0,0,0,,♪ 'CAUSE WE'RE\N       THE POWER RANGERS ♪
+Dialogue: 0,0:00:38.01,0:00:39.11,Default,,0,0,0,,♪ JUNGLE FURY ♪
+Dialogue: 0,0:00:39.11,0:00:41.04,Default,,0,0,0,,♪ JUNGLE FURY ♪
+Dialogue: 0,0:00:41.04,0:00:44.24,Default,,0,0,0,,♪ WE'RE FAST, WE'RE STRONG,\N          UNSTOPPABLE ♪
+Dialogue: 0,0:00:44.25,0:00:46.02,Default,,0,0,0,,♪ JUNGLE FURY ♪
+Dialogue: 0,0:00:46.01,0:00:48.28,Default,,0,0,0,,♪ HERE COMES THE POWER RANGERS ♪
+Dialogue: 0,0:00:48.28,0:00:49.68,Default,,0,0,0,,♪ JUNGLE FURY ♪
+Dialogue: 0,0:00:49.68,0:00:50.91,Default,,0,0,0,,♪ JUNGLE, HERE WE GO! ♪
+Dialogue: 0,0:00:50.92,0:00:52.05,Default,,0,0,0,,GO! GO!
+Dialogue: 0,0:00:52.05,0:00:53.38,Default,,0,0,0,,♪ POWER RANGERS ♪
+Dialogue: 0,0:00:53.39,0:00:55.09,Default,,0,0,0,,GO! GO!
+Dialogue: 0,0:00:55.09,0:00:56.32,Default,,0,0,0,,♪ JUNGLE FURY ♪
+Dialogue: 0,0:00:56.32,0:00:57.59,Default,,0,0,0,,GO! GO!
+Dialogue: 0,0:00:57.59,0:00:59.72,Default,,0,0,0,,♪ POWER RANGERS ♪
+Dialogue: 0,0:00:59.73,0:01:02.03,Default,,0,0,0,,♪ JUNGLE FURY ♪
+Dialogue: 0,0:01:11.44,0:01:14.51,Default,,0,0,0,,[ BREATHING HEAVILY ]
+Dialogue: 0,0:01:14.51,0:01:17.38,Default,,0,0,0,,Carnisoar:\NYOU'LL HAVE TO DO BETTER!
+Dialogue: 0,0:01:17.38,0:01:19.65,Default,,0,0,0,,GET UP!\N      [ GRUNTS ]
+Dialogue: 0,0:01:21.18,0:01:25.12,Default,,0,0,0,,IS THAT ALL YOU'VE GOT,\N      WEAKLING?!
+Dialogue: 0,0:01:25.12,0:01:26.39,Default,,0,0,0,,HE IS NOT WEAK!
+Dialogue: 0,0:01:26.39,0:01:28.66,Default,,0,0,0,,YOU DARE\NINTERRUPT MY TRAINING?!
+Dialogue: 0,0:01:28.66,0:01:32.13,Default,,0,0,0,,I DON'T UNDERSTAND\N   HOW THIS PASSES FOR TRAINING.
+Dialogue: 0,0:01:32.13,0:01:34.56,Default,,0,0,0,,SUCH DISRESPECT!
+Dialogue: 0,0:01:34.56,0:01:37.86,Default,,0,0,0,,HAVE YOU NO CONTROL\N       OF YOUR UNDERLINGS?
+Dialogue: 0,0:01:39.33,0:01:43.67,Default,,0,0,0,,CAMILLE, THAT'S ENOUGH.\N YOU'RE OUT OF LINE.
+Dialogue: 0,0:01:43.67,0:01:44.97,Default,,0,0,0,,BUT DAI SHI --
+Dialogue: 0,0:01:44.97,0:01:47.17,Default,,0,0,0,,I SAID THAT'S ENOUGH!
+Dialogue: 0,0:01:47.17,0:01:49.00,Default,,0,0,0,,THAT'S MORE LIKE IT.
+Dialogue: 0,0:01:49.01,0:01:53.85,Default,,0,0,0,,TODAY'S LESSON --\N NEVER TOLERATE INSUBORDINATION.
+Dialogue: 0,0:01:53.85,0:01:58.69,Default,,0,0,0,,AND WHY DON'T YOU USE YOUR\N   ANIMAL SPIRIT TO FADE AWAY?
+Dialogue: 0,0:01:58.69,0:02:02.39,Default,,0,0,0,,YOU'RE COMPLETELY USELESS.
+Dialogue: 0,0:02:02.39,0:02:04.76,Default,,0,0,0,,GET OUT!
+Dialogue: 0,0:02:10.36,0:02:14.06,Default,,0,0,0,,ALLOW ME TO DESTROY\N         THE RANGERS, CARNISOAR.
+Dialogue: 0,0:02:14.07,0:02:16.70,Default,,0,0,0,,THEY MUST PAY FOR\N       WHAT THEY DID TO BAI LAI!
+Dialogue: 0,0:02:16.70,0:02:19.77,Default,,0,0,0,,YOUR LOYALTY AND RESPECT\N  WILL BE REWARDED.
+Dialogue: 0,0:02:19.77,0:02:21.57,Default,,0,0,0,,DISPOSE OF THEM\N     AS YOU WISH.
+Dialogue: 0,0:02:21.58,0:02:24.58,Default,,0,0,0,,YES, MASTER.
+Dialogue: 0,0:02:28.38,0:02:31.05,Default,,0,0,0,,[ SCREAMING ]
+Dialogue: 0,0:02:31.05,0:02:33.42,Default,,0,0,0,,[ BOTH SCREAM ]
+Dialogue: 0,0:02:36.02,0:02:39.19,Default,,0,0,0,,USUALLY,\N   YOUR FEAR WOULD AMUSE ME...
+Dialogue: 0,0:02:39.19,0:02:40.72,Default,,0,0,0,,BUT NOT TODAY.
+Dialogue: 0,0:02:43.83,0:02:45.90,Default,,0,0,0,,[ COUGHING ]
+Dialogue: 0,0:02:45.90,0:02:48.03,Default,,0,0,0,,HEY! EW!
+Dialogue: 0,0:02:48.04,0:02:51.54,Default,,0,0,0,,WHAT IS THIS -- HALLOWEEN?\N              YOU LOOK HORRIBLE!
+Dialogue: 0,0:02:51.54,0:02:53.31,Default,,0,0,0,,I'M NOT IN THE MOOD\N    FOR YOU, FLIT.
+Dialogue: 0,0:02:53.31,0:02:54.74,Default,,0,0,0,,BUZZ OFF!
+Dialogue: 0,0:02:54.74,0:02:58.71,Default,,0,0,0,,I HATE TO COMPLAIN,\N  BUT YOU EAT LIKE A SUPERMODEL.
+Dialogue: 0,0:02:58.71,0:03:02.88,Default,,0,0,0,,PLEASE, EAT SOMETHING\N         SO I CAN EAT SOMETHING.
+Dialogue: 0,0:03:02.88,0:03:04.38,Default,,0,0,0,,ANYTHING!
+Dialogue: 0,0:03:04.38,0:03:06.55,Default,,0,0,0,,[ INDISTINCT CONVERSATIONS ]
+Dialogue: 0,0:03:12.19,0:03:14.76,Default,,0,0,0,,I WANT TO SIT HERE.
+Dialogue: 0,0:03:14.76,0:03:15.83,Default,,0,0,0,,[ Distorted ] GET OUT!
+Dialogue: 0,0:03:19.60,0:03:21.57,Default,,0,0,0,,Woman:\N            WHAT WAS THAT ABOUT?
+Dialogue: 0,0:03:23.80,0:03:27.00,Default,,0,0,0,,[ Normal voice ]\N   SOMEBODY BRING ME SOME FOOD!
+Dialogue: 0,0:03:28.27,0:03:30.50,Default,,0,0,0,,UH, WELCOME\NTO JUNGLE KARMA PIZZA.
+Dialogue: 0,0:03:30.51,0:03:32.08,Default,,0,0,0,,CAN I HELP YOU?
+Dialogue: 0,0:03:32.08,0:03:35.92,Default,,0,0,0,,WHICH PART OF "BRING ME FOOD"\N          DON'T YOU UNDERSTAND?
+Dialogue: 0,0:03:35.92,0:03:38.59,Default,,0,0,0,,THE PART WHERE YOU WERE\N    YELLING AT ME.
+Dialogue: 0,0:03:38.59,0:03:40.92,Default,,0,0,0,,NOW!
+Dialogue: 0,0:03:45.59,0:03:48.42,Default,,0,0,0,,[ BURPS ]
+Dialogue: 0,0:03:48.43,0:03:49.93,Default,,0,0,0,,INTERESTING.
+Dialogue: 0,0:03:49.93,0:03:53.40,Default,,0,0,0,,I THINK I NEED\N A NEW PRESCRIPTION.
+Dialogue: 0,0:03:53.40,0:03:55.03,Default,,0,0,0,,[ CHUCKLES NERVOUSLY ]
+Dialogue: 0,0:03:59.37,0:04:01.14,Default,,0,0,0,,WHAT'S THE MATTER,\N        FRAN?
+Dialogue: 0,0:04:01.14,0:04:04.51,Default,,0,0,0,,WELL, I-I HAVE A...
+Dialogue: 0,0:04:04.51,0:04:07.11,Default,,0,0,0,,LET'S SAY DIFFICULT CUSTOMER\N                 OVER THERE.
+Dialogue: 0,0:04:07.11,0:04:09.18,Default,,0,0,0,,SHE'S PROBABLY\NJUST HAVING A BAD DAY.
+Dialogue: 0,0:04:09.18,0:04:12.72,Default,,0,0,0,,HERE. YOU STIR THE SAUCE.\NI'LL HANDLE THE CUSTOMER.
+Dialogue: 0,0:04:12.72,0:04:15.05,Default,,0,0,0,,THANKS.
+Dialogue: 0,0:04:16.32,0:04:18.55,Default,,0,0,0,,HI.\N   WELCOME TO JKP.
+Dialogue: 0,0:04:18.56,0:04:19.69,Default,,0,0,0,,I'M LILY.
+Dialogue: 0,0:04:22.80,0:04:25.03,Default,,0,0,0,,ARE YOU NEW IN TOWN?\NI HAVEN'T SEEN YOU HERE BEFORE.
+Dialogue: 0,0:04:25.03,0:04:26.73,Default,,0,0,0,,YES. I'M NEW.
+Dialogue: 0,0:04:26.73,0:04:28.83,Default,,0,0,0,,WELL,\NYOU'RE IN FOR A TREAT.
+Dialogue: 0,0:04:28.84,0:04:30.81,Default,,0,0,0,,AND, UM,\NJUST BETWEEN YOU AND ME,
+Dialogue: 0,0:04:30.80,0:04:33.90,Default,,0,0,0,,I GET A LITTLE CRANKY\NWHEN I'M HUNGRY, TOO.
+Dialogue: 0,0:04:33.91,0:04:36.48,Default,,0,0,0,,I...GOT TO GO.\N   I JUST WANT TO BE LEFT ALONE.
+Dialogue: 0,0:04:36.48,0:04:37.98,Default,,0,0,0,,NO, WAIT!
+Dialogue: 0,0:04:37.98,0:04:41.31,Default,,0,0,0,,I NEED YOU TO TASTE-TEST OUR NEW\NSOY-RIFIC SAFARI PIZZA --
+Dialogue: 0,0:04:41.31,0:04:42.38,Default,,0,0,0,,ON THE HOUSE.
+Dialogue: 0,0:04:46.19,0:04:47.69,Default,,0,0,0,,I'M PRETTY NEW\N  AROUND HERE, TOO.
+Dialogue: 0,0:04:47.69,0:04:50.36,Default,,0,0,0,,BUT DON'T WORRY, YOU'LL MAKE\NHEAPS OF NEW FRIENDS.
+Dialogue: 0,0:04:52.59,0:04:56.69,Default,,0,0,0,,I LOVE THAT TOP.\NGREEN IS REALLY YOUR COLOR.
+Dialogue: 0,0:04:56.70,0:05:01.10,Default,,0,0,0,,LOOK, I KNOW IT CAN BE HARD\N TO BE IN A NEW CITY.
+Dialogue: 0,0:05:01.10,0:05:03.37,Default,,0,0,0,,IF YOU NEED SOMEONE TO TALK TO,\NI'M A PRETTY GOOD LISTENER.
+Dialogue: 0,0:05:03.37,0:05:05.87,Default,,0,0,0,,[ CHUCKLES ]\N                IT'S NOTHING.
+Dialogue: 0,0:05:05.87,0:05:08.60,Default,,0,0,0,,IT'S JUST,\N          SOMEONE I...CARE ABOUT
+Dialogue: 0,0:05:08.61,0:05:10.18,Default,,0,0,0,,REALLY LET ME DOWN.
+Dialogue: 0,0:05:10.18,0:05:12.35,Default,,0,0,0,,SOMETIMES\NPEOPLE MAKE MISTAKES.
+Dialogue: 0,0:05:12.35,0:05:14.35,Default,,0,0,0,,YOU SHOULD GIVE YOUR FRIEND\N   ANOTHER CHANCE.
+Dialogue: 0,0:05:14.35,0:05:18.72,Default,,0,0,0,,ARE YOU ALWAYS SO...NICE\N                 TO EVERYONE?
+Dialogue: 0,0:05:18.72,0:05:21.39,Default,,0,0,0,,I PREFER TO THINK\NI'M A GREAT JUDGE OF CHARACTER.
+Dialogue: 0,0:05:22.62,0:05:24.65,Default,,0,0,0,,I CAN JUST TELL\NYOU'RE A GOOD PERSON.
+Dialogue: 0,0:05:24.66,0:05:27.06,Default,,0,0,0,,MY BOSS\N             THINKS I'M USELESS.
+Dialogue: 0,0:05:27.06,0:05:28.39,Default,,0,0,0,,THAT'S RIDICULOUS.
+Dialogue: 0,0:05:28.39,0:05:32.06,Default,,0,0,0,,SOUNDS TO ME LIKE\N YOU NEED A NEW BOSS.
+Dialogue: 0,0:05:35.80,0:05:36.73,Default,,0,0,0,,MORE...
+Dialogue: 0,0:05:38.17,0:05:40.20,Default,,0,0,0,,...PIZZA?
+Dialogue: 0,0:05:40.21,0:05:42.11,Default,,0,0,0,,IS SHE GONE?
+Dialogue: 0,0:05:42.11,0:05:44.94,Default,,0,0,0,,AW, SHE WASN'T THAT BAD.\NSHE JUST NEEDED A FRIEND.
+Dialogue: 0,0:05:44.95,0:05:47.42,Default,,0,0,0,,WELL,\N        I DON'T TRUST THAT GIRL.
+Dialogue: 0,0:05:47.41,0:05:48.54,Default,,0,0,0,,[ BEEPING ]
+Dialogue: 0,0:05:48.55,0:05:51.18,Default,,0,0,0,,BREAK TIME!\N                  BACK IN A FEW!
+Dialogue: 0,0:05:51.18,0:05:52.68,Default,,0,0,0,,Fran: I KNOW.\N         "THANKS, FRAN."
+Dialogue: 0,0:05:52.69,0:05:54.96,Default,,0,0,0,,"YOU'RE THE GREATEST, FRAN."
+Dialogue: 0,0:05:54.96,0:05:55.99,Default,,0,0,0,,MMM.
+Dialogue: 0,0:06:10.77,0:06:12.94,Default,,0,0,0,,Camille:\N          THERE YOU ARE.
+Dialogue: 0,0:06:17.44,0:06:19.24,Default,,0,0,0,,IT'S TIME FOR A NEW MASTER.
+Dialogue: 0,0:06:27.89,0:06:29.59,Default,,0,0,0,,YES.
+Dialogue: 0,0:06:29.59,0:06:32.16,Default,,0,0,0,,SHE'S NEAR.
+Dialogue: 0,0:06:32.16,0:06:35.26,Default,,0,0,0,,THE ERA OF A NEW MASTER\N        IS ABOUT TO BEGIN.
+Dialogue: 0,0:06:35.26,0:06:36.36,Default,,0,0,0,,[ LAUGHS EVILLY ]
+Dialogue: 0,0:06:36.36,0:06:38.09,Default,,0,0,0,,UP THERE!
+Dialogue: 0,0:06:38.10,0:06:41.67,Default,,0,0,0,,IT'S TIME FOR MY REVENGE,\N             RANGERS!
+Dialogue: 0,0:06:41.67,0:06:43.97,Default,,0,0,0,,I'LL TAKE CARE\N          OF THE BIRD!\NLET'S GO, THEO!
+Dialogue: 0,0:06:45.57,0:06:46.60,Default,,0,0,0,,[ CAWS ]
+Dialogue: 0,0:06:46.61,0:06:48.14,Default,,0,0,0,,WAH!
+Dialogue: 0,0:06:59.35,0:07:02.22,Default,,0,0,0,,YOU CAN'T RUN FROM ME!
+Dialogue: 0,0:07:02.22,0:07:03.79,Default,,0,0,0,,YAH!
+Dialogue: 0,0:07:10.80,0:07:12.10,Default,,0,0,0,,JUNGLE FANS!
+Dialogue: 0,0:07:15.14,0:07:18.27,Default,,0,0,0,,YAH!
+Dialogue: 0,0:07:21.88,0:07:23.01,Default,,0,0,0,,AAH!
+Dialogue: 0,0:07:30.75,0:07:33.32,Default,,0,0,0,,UNH!
+Dialogue: 0,0:07:33.32,0:07:34.95,Default,,0,0,0,,HYAH!
+Dialogue: 0,0:07:44.80,0:07:48.97,Default,,0,0,0,,WITH THE STRENGTH OF A TIGER,\N      STRIKE RIDER, CRUISE!
+Dialogue: 0,0:07:53.94,0:07:56.14,Default,,0,0,0,,LET'S RIDE! HAH!
+Dialogue: 0,0:07:57.28,0:07:58.98,Default,,0,0,0,,FULL THROTTLE!
+Dialogue: 0,0:08:04.85,0:08:06.08,Default,,0,0,0,,YEAH!
+Dialogue: 0,0:08:06.09,0:08:07.66,Default,,0,0,0,,TIGER STRIKE!
+Dialogue: 0,0:08:14.09,0:08:17.02,Default,,0,0,0,,STRIKE RIDER -- HIGH SPEED!
+Dialogue: 0,0:08:21.83,0:08:25.13,Default,,0,0,0,,ATTACK MODE -- GO!
+Dialogue: 0,0:08:33.58,0:08:35.38,Default,,0,0,0,,JUNGLE BO!
+Dialogue: 0,0:08:51.50,0:08:54.14,Default,,0,0,0,,YAAAAH!
+Dialogue: 0,0:08:54.13,0:08:58.07,Default,,0,0,0,,WHOA!\N  COMING DOWN!
+Dialogue: 0,0:09:03.34,0:09:04.51,Default,,0,0,0,,HAH!
+Dialogue: 0,0:09:04.51,0:09:06.98,Default,,0,0,0,,JUNGLE FURY, YELLOW RANGER!
+Dialogue: 0,0:09:06.98,0:09:08.01,Default,,0,0,0,,HYAH!
+Dialogue: 0,0:09:16.16,0:09:19.19,Default,,0,0,0,,CHEETAH JABS!
+Dialogue: 0,0:09:21.53,0:09:22.53,Default,,0,0,0,,[ SIGHS ]
+Dialogue: 0,0:09:22.53,0:09:25.07,Default,,0,0,0,,[ GROANS ]
+Dialogue: 0,0:09:26.40,0:09:30.57,Default,,0,0,0,,BYE-BYE, BIRDIE!
+Dialogue: 0,0:09:30.57,0:09:32.64,Default,,0,0,0,,LIL, YOU ROCK!
+Dialogue: 0,0:09:32.64,0:09:34.44,Default,,0,0,0,,PUT IT THERE.\N ALL RIGHT!
+Dialogue: 0,0:09:34.44,0:09:35.61,Default,,0,0,0,,[ HOWLS ]
+Dialogue: 0,0:09:35.61,0:09:40.35,Default,,0,0,0,,I WON'T STAND\N      FOR THIS HUMILIATION!
+Dialogue: 0,0:09:40.35,0:09:42.55,Default,,0,0,0,,WHOA!\N        I THINK HE'S MAD!
+Dialogue: 0,0:09:42.55,0:09:45.55,Default,,0,0,0,,All:\N      ANIMAL SPIRITS UNITE!
+Dialogue: 0,0:09:45.55,0:09:48.69,Default,,0,0,0,,JUNGLE PRIDE MEGAZORD!
+Dialogue: 0,0:09:48.69,0:09:50.46,Default,,0,0,0,,UP HERE!
+Dialogue: 0,0:09:51.76,0:09:53.13,Default,,0,0,0,,[ LAUGHS EVILLY ]
+Dialogue: 0,0:09:53.13,0:09:55.90,Default,,0,0,0,,SPIRIT OF THE BAT.\N              HYAH!
+Dialogue: 0,0:09:58.76,0:10:00.13,Default,,0,0,0,,[ SCREECHES ]
+Dialogue: 0,0:10:00.13,0:10:03.97,Default,,0,0,0,,All:\N     SPIRIT OF THE BAT UNITE!
+Dialogue: 0,0:10:06.04,0:10:09.31,Default,,0,0,0,,JUNGLE PRIDE WITH BAT POWER!
+Dialogue: 0,0:10:09.31,0:10:12.24,Default,,0,0,0,,THIS FIGHT ISN'T OVER\N   BY A LONG SHOT!
+Dialogue: 0,0:10:12.25,0:10:14.28,Default,,0,0,0,,I'M READY\N       FOR SOME BAT ACTION.
+Dialogue: 0,0:10:14.28,0:10:17.65,Default,,0,0,0,,All:\N  BAT TECHNIQUE -- WIND TUNNEL!
+Dialogue: 0,0:10:17.65,0:10:20.62,Default,,0,0,0,,[ SCREECHES ]
+Dialogue: 0,0:10:24.42,0:10:26.45,Default,,0,0,0,,Casey: YEAH!
+Dialogue: 0,0:10:26.46,0:10:29.13,Default,,0,0,0,,Theo: ALL RIGHT!
+Dialogue: 0,0:10:32.03,0:10:33.63,Default,,0,0,0,,IT MUST BE HERE --
+Dialogue: 0,0:10:33.63,0:10:36.16,Default,,0,0,0,,THE BURIAL PLACE\N       OF THE SEA OVERLORD.
+Dialogue: 0,0:10:37.80,0:10:39.80,Default,,0,0,0,,THIS LIFE TALON\N       WILL GO TO GOOD USE.
+Dialogue: 0,0:10:39.81,0:10:44.11,Default,,0,0,0,,I'M SURE DAI SHI WOULD APPROVE.
+Dialogue: 0,0:10:48.25,0:10:49.28,Default,,0,0,0,,[ COUGHS ]
+Dialogue: 0,0:10:49.28,0:10:51.08,Default,,0,0,0,,YAH! WAIT!
+Dialogue: 0,0:10:51.08,0:10:52.91,Default,,0,0,0,,ARE YOU DOING\NWHAT I THINK YOU'RE DOING?
+Dialogue: 0,0:10:52.92,0:10:55.02,Default,,0,0,0,,I WILL DO WHAT I MUST\N         TO PROTECT HIM.
+Dialogue: 0,0:10:55.02,0:10:56.79,Default,,0,0,0,,NO! DON'T!
+Dialogue: 0,0:10:56.79,0:10:58.96,Default,,0,0,0,,I KNOW WHAT'S BEST, FLIT.
+Dialogue: 0,0:10:58.96,0:11:01.36,Default,,0,0,0,,THIS IS THE ONLY WAY.
+Dialogue: 0,0:11:01.36,0:11:02.43,Default,,0,0,0,,YAH!
+Dialogue: 0,0:11:04.70,0:11:06.50,Default,,0,0,0,,SHE'S CLOSE.
+Dialogue: 0,0:11:10.24,0:11:13.01,Default,,0,0,0,,I HAVE FOUND HER!\N             AT LAST!
+Dialogue: 0,0:11:13.01,0:11:14.68,Default,,0,0,0,,[ SCREAMS ]
+Dialogue: 0,0:11:14.67,0:11:17.84,Default,,0,0,0,,SHE'S SURROUNDED\N        BY A FORCE FIELD.
+Dialogue: 0,0:11:17.84,0:11:20.34,Default,,0,0,0,,[ GRUNTS ]
+Dialogue: 0,0:11:24.22,0:11:26.69,Default,,0,0,0,,ARISE, SEA OVERLORD.
+Dialogue: 0,0:11:26.69,0:11:29.82,Default,,0,0,0,,YOU WILL BE\N      DAI SHI'S NEXT MASTER.
+Dialogue: 0,0:11:31.42,0:11:33.42,Default,,0,0,0,,AAH!
+Dialogue: 0,0:11:33.43,0:11:36.40,Default,,0,0,0,,AAAH! UGH!
+Dialogue: 0,0:11:36.40,0:11:38.00,Default,,0,0,0,,[ GROANS ]
+Dialogue: 0,0:11:40.47,0:11:41.94,Default,,0,0,0,,I AM JELLICA.
+Dialogue: 0,0:11:41.93,0:11:45.30,Default,,0,0,0,,YOU HAVE MY THANKS FOR\N BRINGING ME BACK TO THE LIVING.
+Dialogue: 0,0:11:45.31,0:11:49.91,Default,,0,0,0,,OH, YOUR ROYAL JELLY-NESS...\N  I NEED YOUR HELP.
+Dialogue: 0,0:11:49.91,0:11:55.28,Default,,0,0,0,,OF COURSE, MY LOVELY.\N          WHAT CAN I DO FOR YOU?
+Dialogue: 0,0:11:55.28,0:11:56.58,Default,,0,0,0,,Carnisoar: COME ON!
+Dialogue: 0,0:12:04.46,0:12:06.53,Default,,0,0,0,,HUH?
+Dialogue: 0,0:12:06.53,0:12:09.16,Default,,0,0,0,,HELLO, BOYS.
+Dialogue: 0,0:12:09.16,0:12:11.09,Default,,0,0,0,,WHO ARE YOU?
+Dialogue: 0,0:12:11.10,0:12:13.77,Default,,0,0,0,,JELLICA.\N               YOU LIVE AGAIN.
+Dialogue: 0,0:12:13.77,0:12:15.87,Default,,0,0,0,,YES, CARNISOAR.
+Dialogue: 0,0:12:15.87,0:12:19.44,Default,,0,0,0,,I WAS REVIVED\N    BY A BRAVE YOUNG WARRIOR.
+Dialogue: 0,0:12:19.44,0:12:21.67,Default,,0,0,0,,WHAT HAVE YOU DONE?
+Dialogue: 0,0:12:21.67,0:12:23.67,Default,,0,0,0,,Camille:\N         YOUR SERVICES AS MASTER
+Dialogue: 0,0:12:23.68,0:12:27.05,Default,,0,0,0,,ARE NO LONGER REQUIRED,\N                SKY OVERLORD.
+Dialogue: 0,0:12:27.05,0:12:30.95,Default,,0,0,0,,HA! SO, YOU'VE SEEN FIT\NTO REPLACE ME WITH HER.
+Dialogue: 0,0:12:30.95,0:12:33.22,Default,,0,0,0,,BE CAREFUL\N  WHAT YOU WISH FOR.
+Dialogue: 0,0:12:33.22,0:12:36.05,Default,,0,0,0,,NOW YOU'RE THE ONE\N                WHO'S USELESS,
+Dialogue: 0,0:12:36.06,0:12:39.53,Default,,0,0,0,,SO WHY DON'T YOU\N                JUST FLY AWAY?
+Dialogue: 0,0:12:39.53,0:12:41.73,Default,,0,0,0,,CAMILLE!\N               I'M ONLY DOING\N            WHAT'S BEST FOR YOU.
+Dialogue: 0,0:12:41.73,0:12:44.87,Default,,0,0,0,,JELLICA CAN TAKE YOUR POWER\N              TO THE NEXT LEVEL.
+Dialogue: 0,0:12:44.86,0:12:46.56,Default,,0,0,0,,Jellica: I HAVE NO INTENTION\NOF TEACHING THIS MAN.
+Dialogue: 0,0:12:46.57,0:12:48.24,Default,,0,0,0,,{\i1} YOU{\i0} WILL BE MY STUDENT.
+Dialogue: 0,0:12:48.23,0:12:50.46,Default,,0,0,0,,NO.\N            JARROD IS MY MASTER.
+Dialogue: 0,0:12:50.47,0:12:53.07,Default,,0,0,0,,I DON'T WANT YOU\N           TO TEACH ME ANYTHING.
+Dialogue: 0,0:12:53.07,0:12:54.97,Default,,0,0,0,,WHAT YOU WANT\NIS OF NO MATTER TO ME.
+Dialogue: 0,0:12:54.97,0:12:58.14,Default,,0,0,0,,BUT I REVIVED YOU.\NWATCH YOUR TONE OF VOICE\NWHEN YOU SPEAK TO ME, GIRL.
+Dialogue: 0,0:12:58.14,0:13:00.91,Default,,0,0,0,,I WON'T DO IT.\N                  I REFUSE.
+Dialogue: 0,0:13:00.91,0:13:02.48,Default,,0,0,0,,HAH!
+Dialogue: 0,0:13:05.08,0:13:08.38,Default,,0,0,0,,[ LAUGHS EVILLY ]\N         THIS SHOULD BE AMUSING.
+Dialogue: 0,0:13:08.39,0:13:10.89,Default,,0,0,0,,[ GROANING ]
+Dialogue: 0,0:13:10.89,0:13:12.39,Default,,0,0,0,,OKAY! I'LL DO IT!
+Dialogue: 0,0:13:12.39,0:13:15.66,Default,,0,0,0,,JUST...\N               LEAVE HIM ALONE.
+Dialogue: 0,0:13:15.66,0:13:17.43,Default,,0,0,0,,UNH!
+Dialogue: 0,0:13:17.43,0:13:18.66,Default,,0,0,0,,DAI SHI!
+Dialogue: 0,0:13:18.67,0:13:21.00,Default,,0,0,0,,I THOUGHT YOU'D SEE IT\N   MY WAY, STUDENT.
+Dialogue: 0,0:13:21.00,0:13:23.77,Default,,0,0,0,,NOW, OUR FIRST\N  ORDER OF BUSINESS
+Dialogue: 0,0:13:23.77,0:13:27.47,Default,,0,0,0,,IS TO LET THE HUMANS KNOW THAT\NTHERE IS A NEW MASTER IN TOWN.
+Dialogue: 0,0:13:32.98,0:13:35.15,Default,,0,0,0,,HYAH! OH!
+Dialogue: 0,0:13:35.15,0:13:39.42,Default,,0,0,0,,OH! JAGUAR STYLE.\N       DON'T EVEN SEE IT COMING.
+Dialogue: 0,0:13:39.42,0:13:41.55,Default,,0,0,0,,OKAY, GET READY\NFOR AN INCREDIBLE COMEBACK.
+Dialogue: 0,0:13:41.55,0:13:43.62,Default,,0,0,0,,ARE YOU SURE YOU DON'T\N         WANT TO CALL IT A GAME?
+Dialogue: 0,0:13:43.62,0:13:45.45,Default,,0,0,0,,NO WAY. THERE'S STILL\N     A MINUTE ON THE CLOCK.
+Dialogue: 0,0:13:45.46,0:13:49.00,Default,,0,0,0,,ONLY YOU WOULD THINK THAT\NYOU COULD COME BACK FROM\N20 POINTS BEHIND.
+Dialogue: 0,0:13:49.00,0:13:52.30,Default,,0,0,0,,OKAY,\N      SO MY GAME'S A LITTLE OFF.
+Dialogue: 0,0:13:52.30,0:13:54.53,Default,,0,0,0,,I HAD THE STRANGEST CUSTOMER\N                    TODAY.
+Dialogue: 0,0:13:54.53,0:13:57.63,Default,,0,0,0,,I CAN'T SHAKE THE FEELING\N          THAT WE'VE MET BEFORE.
+Dialogue: 0,0:13:57.64,0:13:59.47,Default,,0,0,0,,BETTER SCHEDULE A REMATCH.
+Dialogue: 0,0:13:59.47,0:14:01.24,Default,,0,0,0,,WE GOT TROUBLE\N       IN THE HARBOR, GUYS.
+Dialogue: 0,0:14:04.51,0:14:06.71,Default,,0,0,0,,HYAH!\N              HYAH!
+Dialogue: 0,0:14:06.71,0:14:09.04,Default,,0,0,0,,HYAH!\NHYAH!                      HYAH!
+Dialogue: 0,0:14:09.05,0:14:10.85,Default,,0,0,0,,HEY, WHAT'S THAT?
+Dialogue: 0,0:14:13.55,0:14:14.55,Default,,0,0,0,,[ SCREAMING ]
+Dialogue: 0,0:14:14.55,0:14:16.55,Default,,0,0,0,,[ LAUGHS EVILLY ]
+Dialogue: 0,0:14:16.56,0:14:18.66,Default,,0,0,0,,YAH!                        YAH!
+Dialogue: 0,0:14:18.66,0:14:21.06,Default,,0,0,0,,NOW WHAT?
+Dialogue: 0,0:14:21.06,0:14:23.43,Default,,0,0,0,,WHAT, INDEED.
+Dialogue: 0,0:14:23.43,0:14:26.43,Default,,0,0,0,,A JELLYFISH!\NSHE'S GOING DOWN!
+Dialogue: 0,0:14:26.43,0:14:29.86,Default,,0,0,0,,All:\N      ANIMAL SPIRITS UNITE!
+Dialogue: 0,0:14:29.87,0:14:31.47,Default,,0,0,0,,YA!\NYA!                          YA!
+Dialogue: 0,0:14:39.88,0:14:41.75,Default,,0,0,0,,[ LAUGHS EVILLY ]
+Dialogue: 0,0:14:41.75,0:14:43.32,Default,,0,0,0,,YA!
+Dialogue: 0,0:14:44.38,0:14:46.35,Default,,0,0,0,,WHAT JUST HAPPENED HERE?
+Dialogue: 0,0:14:46.35,0:14:48.32,Default,,0,0,0,,SHE'S TOO SLIMY!\N  WE GOT TO TRY SOMETHING ELSE!
+Dialogue: 0,0:14:50.82,0:14:52.95,Default,,0,0,0,,[ LAUGHING EVILLY ]
+Dialogue: 0,0:14:56.56,0:15:01.73,Default,,0,0,0,,All:\N        HYAH! SAVAGE SPIN!
+Dialogue: 0,0:15:01.73,0:15:03.16,Default,,0,0,0,,HYAH!\NHYAH!                      HYAH!
+Dialogue: 0,0:15:03.17,0:15:05.64,Default,,0,0,0,,SURPRISE.
+Dialogue: 0,0:15:05.64,0:15:08.34,Default,,0,0,0,,I JUST WANTED TO\NPLAY WITH YOU FOR A BIT.
+Dialogue: 0,0:15:08.34,0:15:12.14,Default,,0,0,0,,BUT KNOW THIS -- THE NEW NAME\N IN EVIL IS JELLICA.
+Dialogue: 0,0:15:12.14,0:15:13.74,Default,,0,0,0,,HEY, GET OFF!
+Dialogue: 0,0:15:13.75,0:15:15.38,Default,,0,0,0,,[ ALL SCREAMING ]
+Dialogue: 0,0:15:23.79,0:15:26.29,Default,,0,0,0,,THAT WAS UGLY.
+Dialogue: 0,0:15:26.29,0:15:28.69,Default,,0,0,0,,SHE'S NOT{\i1} THAT{\i0} TOUGH.\NWE'LL GET HER NEXT TIME.
+Dialogue: 0,0:15:28.70,0:15:31.77,Default,,0,0,0,,LILY, GET REAL.\N      SHE'S JUST TOYING WITH US.
+Dialogue: 0,0:15:31.76,0:15:34.16,Default,,0,0,0,,Jellica:\N        [ LAUGHS EVILLY ]
+Dialogue: 0,0:15:34.17,0:15:36.24,Default,,0,0,0,,YOU'RE RIGHT.
+Dialogue: 0,0:15:36.24,0:15:38.44,Default,,0,0,0,,I COULD HAVE\N      DESTROYED YOU EASILY,
+Dialogue: 0,0:15:38.44,0:15:42.51,Default,,0,0,0,,BUT I WANTED TO SAVE THAT\N   PLEASURE FOR MY NEW STUDENT.
+Dialogue: 0,0:15:47.65,0:15:50.22,Default,,0,0,0,,[ ALL SCREAM ]
+Dialogue: 0,0:15:51.72,0:15:53.95,Default,,0,0,0,,WE'RE STUCK!
+Dialogue: 0,0:15:53.95,0:15:57.02,Default,,0,0,0,,NO! AAH!\N                 [ GRUNTING ]
+Dialogue: 0,0:15:59.36,0:16:03.50,Default,,0,0,0,,FOR UNDERESTIMATING ME,\N   YOU WILL BE THE FIRST TO GO.
+Dialogue: 0,0:16:03.50,0:16:05.37,Default,,0,0,0,,DO IT.
+Dialogue: 0,0:16:09.00,0:16:11.40,Default,,0,0,0,,HYAH!
+Dialogue: 0,0:16:11.40,0:16:15.14,Default,,0,0,0,,GOODBYE, YELLOW RANGER.\N  [ LAUGHS EVILLY ]
+Dialogue: 0,0:16:15.14,0:16:16.64,Default,,0,0,0,,[ WHIMPERS ]
+Dialogue: 0,0:16:16.64,0:16:18.64,Default,,0,0,0,,NO, DON'T!\N                        LILY!
+Dialogue: 0,0:16:18.65,0:16:20.55,Default,,0,0,0,,YAH!
+Dialogue: 0,0:16:21.85,0:16:24.28,Default,,0,0,0,,[ GRUNTING ]
+Dialogue: 0,0:16:27.69,0:16:29.79,Default,,0,0,0,,I CAN'T.
+Dialogue: 0,0:16:31.06,0:16:32.76,Default,,0,0,0,,WHY DO YOU HESITATE?
+Dialogue: 0,0:16:32.76,0:16:35.36,Default,,0,0,0,,I JUST...CAN'T.
+Dialogue: 0,0:16:35.36,0:16:36.89,Default,,0,0,0,,UGH!
+Dialogue: 0,0:16:38.36,0:16:40.56,Default,,0,0,0,,AAH! UGH!
+Dialogue: 0,0:16:40.57,0:16:43.37,Default,,0,0,0,,[ GROANING ]
+Dialogue: 0,0:16:44.50,0:16:45.97,Default,,0,0,0,,ARE YOU ALL RIGHT?
+Dialogue: 0,0:16:45.97,0:16:47.60,Default,,0,0,0,,GET AWAY FROM ME!
+Dialogue: 0,0:16:47.61,0:16:49.18,Default,,0,0,0,,YOU FOOL!
+Dialogue: 0,0:16:49.18,0:16:52.35,Default,,0,0,0,,I COULD HAVE GIVEN YOU\NMORE POWER THAN YOU'D\NEVER DREAMED OF.
+Dialogue: 0,0:16:52.34,0:16:54.88,Default,,0,0,0,,THERE IS NO ONE HERE\NWORTHY OF BEING MY STUDENT.
+Dialogue: 0,0:16:54.88,0:16:57.81,Default,,0,0,0,,I AM WASTING MY TIME.
+Dialogue: 0,0:16:57.82,0:16:59.55,Default,,0,0,0,,RAAH!
+Dialogue: 0,0:17:01.32,0:17:03.32,Default,,0,0,0,,AAH!
+Dialogue: 0,0:17:03.32,0:17:04.65,Default,,0,0,0,,[ BREATHING HEAVILY ]
+Dialogue: 0,0:17:04.66,0:17:06.16,Default,,0,0,0,,HUH?\N               NO!
+Dialogue: 0,0:17:06.16,0:17:07.43,Default,,0,0,0,,HOW DARE YOU?!
+Dialogue: 0,0:17:12.67,0:17:15.61,Default,,0,0,0,,RAAH!
+Dialogue: 0,0:17:17.00,0:17:18.70,Default,,0,0,0,,[ BREATHING HEAVILY ]
+Dialogue: 0,0:17:21.54,0:17:24.37,Default,,0,0,0,,[ LAUGHS EVILLY ]
+Dialogue: 0,0:17:24.38,0:17:28.38,Default,,0,0,0,,IMPRESSIVE,\N BUT NOT GOOD ENOUGH.
+Dialogue: 0,0:17:31.58,0:17:33.88,Default,,0,0,0,,[ LAUGHS ] WHAT?!
+Dialogue: 0,0:17:33.89,0:17:35.72,Default,,0,0,0,,I'M NOT THROUGH.
+Dialogue: 0,0:17:37.49,0:17:40.69,Default,,0,0,0,,JELLICA, I AM WORTHY\N            TO BE YOUR STUDENT.
+Dialogue: 0,0:17:40.69,0:17:43.09,Default,,0,0,0,,LET ME SHOW YOU.
+Dialogue: 0,0:17:43.10,0:17:46.27,Default,,0,0,0,,YOU DARE TO SUGGEST YOU CAN\NDEFEAT ME, THE SEA OVERLORD?
+Dialogue: 0,0:17:46.27,0:17:48.54,Default,,0,0,0,,YOU UNDERESTIMATE\N                  MY POWER.
+Dialogue: 0,0:17:48.53,0:17:49.86,Default,,0,0,0,,HYAH!
+Dialogue: 0,0:17:51.47,0:17:54.74,Default,,0,0,0,,I CALL FORTH THE SPIRIT\N            OF THE MIGHTY LION!
+Dialogue: 0,0:18:08.49,0:18:11.53,Default,,0,0,0,,THAT'S MORE LIKE IT.
+Dialogue: 0,0:18:11.52,0:18:13.12,Default,,0,0,0,,NOW YOU HAVE TO\N                BE HIS MASTER.
+Dialogue: 0,0:18:13.13,0:18:16.06,Default,,0,0,0,,OF COURSE, GIRL --\NAS I HAVE PLANNED ALL ALONG.
+Dialogue: 0,0:18:16.06,0:18:18.76,Default,,0,0,0,,WHAT?\NYOU'RE ALL JUST PAWNS\N IN MY LITTLE GAME.
+Dialogue: 0,0:18:18.77,0:18:22.07,Default,,0,0,0,,I DIDN'T WANT YOU\NTO{\i1} ASK{\i0} TO BE MY STUDENT.
+Dialogue: 0,0:18:22.07,0:18:24.17,Default,,0,0,0,,I WANTED YOU TO{\i1} DEMAND{\i0} IT.
+Dialogue: 0,0:18:24.17,0:18:27.30,Default,,0,0,0,,THEN YOU NEVER\N         WANTED TO BE{\i1} MY{\i0} MASTER?
+Dialogue: 0,0:18:27.31,0:18:29.34,Default,,0,0,0,,YOU ARE STRONG, GIRL.
+Dialogue: 0,0:18:29.34,0:18:32.64,Default,,0,0,0,,BUT WITH MY HELP,\NTHIS ONE HAS THE POTENTIAL
+Dialogue: 0,0:18:32.65,0:18:35.12,Default,,0,0,0,,TO REACH THE HIGHEST LEVELS\N       OF EVIL.
+Dialogue: 0,0:18:35.11,0:18:38.11,Default,,0,0,0,,ARE YOU READY TO BEGIN?
+Dialogue: 0,0:18:38.12,0:18:41.99,Default,,0,0,0,,YES, MASTER.\N        WHATEVER YOU WISH.
+Dialogue: 0,0:18:45.02,0:18:46.69,Default,,0,0,0,,[ LAUGHS EVILLY ]
+Dialogue: 0,0:18:46.69,0:18:50.26,Default,,0,0,0,,WHAT DO YOU THINK\N   OF MY NEW STUDENT, CARNISOAR?
+Dialogue: 0,0:18:50.26,0:18:53.30,Default,,0,0,0,,YOU ARE THE QUEEN\NOF TRICKERY AND MIND GAMES.
+Dialogue: 0,0:18:53.30,0:18:56.67,Default,,0,0,0,,THANK YOU.\N      I AM JUST GETTING STARTED.
+Dialogue: 0,0:18:56.67,0:18:59.77,Default,,0,0,0,,WELL, THEN.\NMY WORK HERE IS DONE.
+Dialogue: 0,0:18:59.77,0:19:03.61,Default,,0,0,0,,COME, MY STUDENT.\NYOU HAVE MUCH TO LEARN.
+Dialogue: 0,0:19:03.61,0:19:07.08,Default,,0,0,0,,WE'LL PLAY WITH THOSE RANGERS\N     ANOTHER DAY.
+Dialogue: 0,0:19:07.08,0:19:09.15,Default,,0,0,0,,[ LAUGHS ]
+Dialogue: 0,0:19:09.15,0:19:10.52,Default,,0,0,0,,CAMILLE...
+Dialogue: 0,0:19:10.52,0:19:12.89,Default,,0,0,0,,I NEED YOU AT THE TEMPLE\N  WHILE I CONTINUE MY TRAINING.
+Dialogue: 0,0:19:19.19,0:19:20.72,Default,,0,0,0,,GRAB THIS!
+Dialogue: 0,0:19:22.36,0:19:23.56,Default,,0,0,0,,HYAH!
+Dialogue: 0,0:19:23.56,0:19:26.36,Default,,0,0,0,,FIRE!
+Dialogue: 0,0:19:29.34,0:19:31.17,Default,,0,0,0,,HEY, DID YOU\N          JUST HELP US?
+Dialogue: 0,0:19:31.17,0:19:32.40,Default,,0,0,0,,I DON'T GET IT.
+Dialogue: 0,0:19:32.40,0:19:34.23,Default,,0,0,0,,I ALWAYS PAY MY DEBTS.
+Dialogue: 0,0:19:36.98,0:19:40.31,Default,,0,0,0,,[ GASPS ]\N     POWER DOWN.
+Dialogue: 0,0:19:40.31,0:19:41.48,Default,,0,0,0,,YOU.
+Dialogue: 0,0:19:41.48,0:19:43.85,Default,,0,0,0,,YOU HELPED ME\N         WITH A PROBLEM,
+Dialogue: 0,0:19:43.85,0:19:45.28,Default,,0,0,0,,SO NOW WE'RE EVEN.
+Dialogue: 0,0:19:45.28,0:19:48.08,Default,,0,0,0,,WAIT. SOMEBODY FILL ME IN HERE.\N               {\i1} YOU{\i0} HELPED{\i1} HER?{\i0}
+Dialogue: 0,0:19:48.09,0:19:50.96,Default,,0,0,0,,SHE CAME INTO THE PIZZA PARLOR\N     IN DISGUISE.
+Dialogue: 0,0:19:50.96,0:19:53.83,Default,,0,0,0,,IF I'D HAVE KNOWN\N    IT WAS HER --
+Dialogue: 0,0:19:53.83,0:19:56.50,Default,,0,0,0,,YOU PROBABLY WOULD HAVE\N       DONE THE SAME THING,
+Dialogue: 0,0:19:56.50,0:19:58.67,Default,,0,0,0,,BECAUSE YOU'RE\N         A SILLY FOOL,
+Dialogue: 0,0:19:58.66,0:20:02.33,Default,,0,0,0,,WHO BELIEVES THAT, DEEP DOWN,\N    EVERYONE'S A GOOD PERSON.
+Dialogue: 0,0:20:02.33,0:20:06.17,Default,,0,0,0,,SO MUCH FOR BEING\N   A GREAT JUDGE OF CHARACTER.
+Dialogue: 0,0:20:06.17,0:20:07.27,Default,,0,0,0,,[ CHUCKLES ]
+Dialogue: 0,0:20:24.66,0:20:28.90,Default,,0,0,0,,LIL, YOU'VE BEEN WIPING\NTHE SAME TABLE FOR 10 MINUTES.
+Dialogue: 0,0:20:28.90,0:20:31.60,Default,,0,0,0,,I THINK IT'S EVEN\N CLEAN ENOUGH FOR ME.
+Dialogue: 0,0:20:34.03,0:20:37.40,Default,,0,0,0,,HEY, WHY DON'T WE TAKE A BREAK\NAND GO SHOOT SOME HOOPS?
+Dialogue: 0,0:20:37.40,0:20:40.60,Default,,0,0,0,,NO, THANKS.\N     YOU'LL JUST BEAT ME ANYWAY.
+Dialogue: 0,0:20:44.44,0:20:45.94,Default,,0,0,0,,LILY...
+Dialogue: 0,0:20:45.95,0:20:48.08,Default,,0,0,0,,I'VE KNOWN YOU\N               FOR A LONG TIME.
+Dialogue: 0,0:20:48.08,0:20:49.91,Default,,0,0,0,,I KNOW\N           WHAT'S BOTHERING YOU.
+Dialogue: 0,0:20:49.92,0:20:51.82,Default,,0,0,0,,SHE PLAYED ME, THEO.\NSHE TOTALLY PLAYED ME.
+Dialogue: 0,0:20:51.82,0:20:53.42,Default,,0,0,0,,I KNOW IT FEELS THAT WAY,
+Dialogue: 0,0:20:53.42,0:20:56.39,Default,,0,0,0,,BUT YOU SHOULD NEVER FEEL BADLY\N ABOUT REACHING OUT TO SOMEONE.
+Dialogue: 0,0:20:56.39,0:20:58.16,Default,,0,0,0,,WELL, MAYBE SHE'S RIGHT.
+Dialogue: 0,0:20:58.16,0:20:59.63,Default,,0,0,0,,MAYBE I AM A FOOL
+Dialogue: 0,0:20:59.63,0:21:02.16,Default,,0,0,0,,FOR ALWAYS SEEING\NTHE BRIGHT SIDE OF THINGS.
+Dialogue: 0,0:21:02.16,0:21:05.66,Default,,0,0,0,,NO WAY! THAT'S ONE OF THE THINGS\N          I LIKE MOST ABOUT YOU.
+Dialogue: 0,0:21:05.66,0:21:08.39,Default,,0,0,0,,REALLY?
+Dialogue: 0,0:21:08.40,0:21:10.87,Default,,0,0,0,,YEAH.
+Dialogue: 0,0:21:10.87,0:21:13.87,Default,,0,0,0,,I MEAN,\N     WE{\i1} ALL{\i0} LIKE THAT ABOUT YOU.
+Dialogue: 0,0:21:13.87,0:21:15.54,Default,,0,0,0,,BESIDES,\N  CAMILLE'S THE ONE MISSING OUT.
+Dialogue: 0,0:21:15.54,0:21:16.87,Default,,0,0,0,,SHE DOESN'T HAVE\N                 ANY FRIENDS,
+Dialogue: 0,0:21:16.88,0:21:19.61,Default,,0,0,0,,ASSUMING THE EVIL MONSTERS\N              SHE HANGS OUT WITH
+Dialogue: 0,0:21:19.61,0:21:21.11,Default,,0,0,0,,AREN'T EXACTLY\N                PARTY ANIMALS.
+Dialogue: 0,0:21:21.11,0:21:22.31,Default,,0,0,0,,[ CHUCKLES ]
+Dialogue: 0,0:21:22.31,0:21:25.68,Default,,0,0,0,,PRESENTING MY LATEST\N     AND GREATEST CREATION...
+Dialogue: 0,0:21:25.68,0:21:30.28,Default,,0,0,0,,THE TROPICAL TOFU\N        TERRIFIC...NESS.
+Dialogue: 0,0:21:30.29,0:21:33.39,Default,,0,0,0,,OKAY, THE NAME NEEDS WORK,\N     BUT THE PIZZA'S AWESOME.
+Dialogue: 0,0:21:33.39,0:21:36.76,Default,,0,0,0,,I'M SO HUNGRY.\N        WELL, THERE'S A SHOCKER.
+Dialogue: 0,0:21:36.76,0:21:39.03,Default,,0,0,0,,EAT UP, RANGERS.\NYOU'RE GONNA NEED YOUR STRENGTH.
+Dialogue: 0,0:21:39.03,0:21:40.96,Default,,0,0,0,,JARROD'S\N        GOT A NEW MASTER,
+Dialogue: 0,0:21:40.97,0:21:43.57,Default,,0,0,0,,AND THAT MEANS\N    A LOT MORE TROUBLE FOR US.
+Dialogue: 0,0:21:43.57,0:21:45.07,Default,,0,0,0,,DON'T BE SUCH A DOWNER,\N                     RJ.
+Dialogue: 0,0:21:45.07,0:21:48.94,Default,,0,0,0,,AS LONG AS WE HAVE EACH OTHER,\N            NOBODY CAN BEAT US.
+Dialogue: 0,0:21:50.81,0:21:53.24,Default,,0,0,0,,HERE'S TO THE RANGERS.
+Dialogue: 0,0:21:53.25,0:21:55.85,Default,,0,0,0,,All:\N         TO THE RANGERS!
+Dialogue: 0,0:22:02.32,0:22:03.75,Default,,0,0,0,,[ THEME MUSIC PLAYS ]
